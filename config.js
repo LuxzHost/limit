@@ -1,4 +1,4 @@
 module.exports = {
-    token: '8307556857:AAFKcl3NHGWWp6xMr4o6E8k46NdNMPg3QYY',
+    token: '8307556857:AAFdMoHK0bI-9ommHEufOm2rUWLpmBdm84A',
     ownerId: '8308781053'
 };
