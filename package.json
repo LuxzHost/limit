@@ -1,0 +1,22 @@
+{
+  "name": "telegram-forward-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram untuk meneruskan pesan ke owner dan membalas pesan pengguna.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "nodejs",
+    "forward",
+    "sticker",
+    "reply"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
